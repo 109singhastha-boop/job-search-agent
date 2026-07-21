@@ -1,0 +1,48 @@
+🔧 Enhanced Job Search System Setup:
+✅ Loading configuration from .env file...
+📦 Required packages: pip install crewai langchain langchain-openai requests python-dotenv PyPDF2 pdfplumber
+
+==================================================
+📄 Found resume file: resume.pdf
+📄 Parsing resume from: resume.pdf
+✅ Resume parsed and ready for analysis!
+🚀 Starting PERSONALIZED job search for 'AI/ML Engineer' in 'Tampa, FL'...
+📄 Using resume content for personalized recommendations
+📝 This process will:
+   1. Search for relevant job openings
+   2. Compare job requirements with your background
+   3. Create personalized skill development plan
+   4. Prepare customized interview strategies
+   5. Generate targeted career optimization plan
+   6. Provide actionable next steps
+
+==================================================
+[... then a long stream of CrewAI's own verbose agent logs — each
+ agent "thinking," calling tools, and handing off to the next agent ...]
+
+✅ Personalized job search analysis complete!
+📄 Detailed results saved to 'task_output.txt'
+🎯 All recommendations are tailored to your specific background!
+==================================================
+
+📊 Final Summary:
+
+=== Senior Job Search Specialist - Search for current job openings ===
+
+Title: Machine Learning Engineer
+Company: (sample company name)
+Location: Tampa, FL
+Salary: 120000
+Description: Sample listing -- build and deploy ML pipelines for
+production systems, collaborate with cross-functional teams.
+URL: https://example.com/job/sample-1
+---
+Title: AI Engineer, Applied Research
+Company: (sample company name)
+Location: Remote (US)
+Salary: 135000
+Description: Sample listing -- design multi-agent and RAG based
+systems, own model deployment end to end.
+URL: https://example.com/job/sample-2
+---
+
