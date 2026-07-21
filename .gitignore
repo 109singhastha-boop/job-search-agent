@@ -1,0 +1,5 @@
+venv/
+.env
+resume.pdf
+task_output.txt
+__pycache__/
